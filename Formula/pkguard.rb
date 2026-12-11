@@ -1,28 +1,28 @@
 class Pkguard < Formula
   desc "Scan package-manager settings and advisories across a folder of repos"
   homepage "https://pkguard.dev"
-  version "1.3.0"
+  version "1.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.0/pkguard-darwin-arm64"
-      sha256 "f82fe064d2703607078ba1516d0e03273a15fa106556475e6e0c7012fd09dec3"
+      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.1/pkguard-darwin-arm64"
+      sha256 "eb71780c358e3c45156aba84960dc47bfe927cd6dfe133f98b3d167a953dd4dd"
     end
     on_intel do
-      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.0/pkguard-darwin-x64"
-      sha256 "9736b51ed97d7c6c190e4b4cf7eb5f575a1d16ecd9933d5edc0b715b2b9beb3a"
+      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.1/pkguard-darwin-x64"
+      sha256 "3c2ece65d8b293ced752ba9c1861d76c00659a959451291feb2007196e053470"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.0/pkguard-linux-arm64"
-      sha256 "6a7096e2fc5cca8a53464781cda8d64e034e3db4c6d77da28cd3b474a5b74894"
+      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.1/pkguard-linux-arm64"
+      sha256 "45b22f3c34afb46112c20a24a9e79c6a7faa34dc38533d3ccd662a7652589fa7"
     end
     on_intel do
-      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.0/pkguard-linux-x64"
-      sha256 "2928e4ddef3c48a4998f63a52fdcf80b209018f484c790033d7c2564b337e66f"
+      url "https://github.com/jackmcpickle/pkguard/releases/download/v1.3.1/pkguard-linux-x64"
+      sha256 "5e0272a32f4abef64b4cf45c61ec6091c83f0264b153e28bfc971c2bedae9d18"
     end
   end
 
